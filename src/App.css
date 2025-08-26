@@ -1,0 +1,25 @@
+.contenedor {
+  background: linear-gradient(135deg, #f0f0f0, #dcdcdc); /* degradado sutil */
+  padding: 2rem;
+  border-radius: 20px; /* bordes más suaves */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* sombra más suave y realista */
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+/* efecto al pasar el mouse */
+.contenedor:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+  .contenedor {
+    margin: 20px;
+    padding: 1.5rem;
+  }
+}
